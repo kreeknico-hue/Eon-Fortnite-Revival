@@ -8,3 +8,6 @@ eon is skidded they use a modified Momentum
 momentum is a backend forked from LawinServer2, momentum is a backend that is written by someone else so it's a skid
 
 # Eon Is A Gambling Service Now
+dw the site is gonna stay down 
+the Eon X Casino is going down
+while I'm here
